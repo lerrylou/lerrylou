@@ -41,7 +41,7 @@
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=lerrylou&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=0ea5e9&line=7c3aed&point=ffffff)
 
-![Profile 3D Contrib](https://raw.githubusercontent.com/yoshi389111/github-profile-3d-contrib/main/docs/demo.svg)
+![Profile 3D Contrib](./profile-3d-contrib/profile-green-animate.svg)
 
 ![Trophies](https://github-profile-trophy.vercel.app/?username=lerrylou&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
 

@@ -45,6 +45,8 @@
 
 ![Trophies](https://github-profile-trophy.vercel.app/?username=lerrylou&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
 
+[![dhoells-wabot](https://img.shields.io/badge/dhoells--wabot-contributor-16a34a?style=for-the-badge&logo=whatsapp&logoColor=white)](https://github.com/lerrylou/dhoells-wabot)
+
 </div>
 
 ---
